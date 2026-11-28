@@ -84,3 +84,21 @@ en el futuro sin tener que modificar la lógica que utiliza la colección
 | Orden personalizado | no como caracteristica del set | si mediante `Comparator` |
 | Uso típico | Pertenencia/unicidad           | unicidad + orden         |
 
+
+
+## 4 Ejemplos de Unión, intersección y diferencia:
+
+| Operación | Notación | Método | Resultado |
+|---|---|---|---|
+| Unión | A ∪ B | `addAll()` | {1, 2, 3, 4, 5, 6, 7, 8} |
+| Intersección | A ∩ B | `retainAll()` | {4, 5} |
+| Diferencia | A − B | `removeAll()` | {1, 2, 3} |
+| Diferencia simétrica | A △ B | unión menos intersección | {1, 2, 3, 6, 7, 8} |
+
+
+
+
+
+
+
+
